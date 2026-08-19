@@ -59,7 +59,7 @@ export default function HundepensionWebsite() {
         const ep = p.endpoints?.find(e => e.op === 'list');
         if (ep) {
           const result = await listPublicRecords(c, p, { appId: ep.app_id, limit: 1 });
-          const first = Object.values(result)[0] as WebsiteRecord | undefined;
+          const first = Object.values(result)[0] as unknown as WebsiteRecord | undefined;
           setWebsite(first ?? null);
         }
       }
