@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "Kunden": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Kontaktinformationen), keine Preise, keine Datumspaare, keine Number-Berechnungen möglich"
+    },
+    "Hunde": {
+      "placeholders_set": 9,
+      "defaults_keys": ["impfstatus"],
+      "computed_keys": [],
+      "reason": "Tierstammdaten mit Gewicht als reine Kennzahl. Keine Preis-Lookups, keine Datumspaare, kein computed notwendig"
+    },
+    "Plätze": {
+      "placeholders_set": 4,
+      "defaults_keys": ["verfuegbar"],
+      "computed_keys": [],
+      "reason": "Platz-Verwaltung, reine Stammdaten. Keine Preisfelder, keine Berechnungen, keine Datumspaare"
+    },
+    "Buchungen": {
+      "placeholders_set": 8,
+      "defaults_keys": ["anreisedatum", "abreisedatum", "status"],
+      "computed_keys": ["_aufenthalt_dauer_nächte"],
+      "reason": "Aufenthalts-Entity (HEURISTIK erfüllt): Zwei Datumsfelder (anreise/abreise) + Status-Lookup → Dauer-Berechnung als virtuelles Feld für Aggregat-Anzeige. Preis ist direktes Input-Feld ohne applookup-Target"
+    },
+    "Buchungsanfragen": {
+      "placeholders_set": 11,
+      "defaults_keys": ["wunsch_anreise", "wunsch_abreise", "anfrage_status"],
+      "computed_keys": ["_anfrage_dauer_nächte"],
+      "reason": "Anfrage-Entity mit Datumsbereich (wunsch_anreise/abreise): virtueller Dauer-Hinweis. Status-Lookup mit Default 'Neu'. Keine Preis-Felder, keine Multi-Lookups"
+    },
+    "Pfoten-Porträts": {
+      "placeholders_set": 6,
+      "defaults_keys": ["erstellungsdatum", "versandstatus"],
+      "computed_keys": [],
+      "reason": "Dokumentation von Portraits: applookups zu Buchungen und Hunde, aber kein Preis-Target-Feld vorhanden. Keine berechenbaren Relationen, nur statische Lookup-Defaults"
+    },
+    "Website": {
+      "placeholders_set": 13,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Konfigurationsseite für Website-Inhalte: Text, Textarea, Email, Kontaktinformationen. Anzahl-Plätze ist reine Erfassungszahl (kein Multiplikand). Keine Datumspaare, keine Preis-Berechnungen"
+    }
+  }
+}

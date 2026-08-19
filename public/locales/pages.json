@@ -1,0 +1,40 @@
+{
+  "pages": {
+    "en": {
+      "Abreisen heute": "Departures Today",
+      "Anfrage anlegen": "Create Request",
+      "Anfrage bestätigt": "Request Confirmed",
+      "Anreisen & Abreisen heute": "Arrivals & Departures Today",
+      "Anreisen heute": "Arrivals Today",
+      "Auschecken": "Check Out",
+      "Ausgecheckt": "Checked Out",
+      "Belegt heute": "Occupied Today",
+      "Bestätigen": "Confirm",
+      "Buchung": "Booking",
+      "Buchung verschoben": "Booking Rescheduled",
+      "Check-out ausstehend": "Check-Out Pending",
+      "Einchecken": "Check In",
+      "Einchecken ausstehend": "Check-In Pending",
+      "Eingecheckt": "Checked In",
+      "Erste Buchung anlegen": "Create First Booking",
+      "Freie Plätze": "Available Spots",
+      "Heute keine An- oder Abreisen geplant.": "No arrivals or departures scheduled today.",
+      "Heute reist {0} ab.": "{0} is departing today.",
+      "Heute reist {0} an.": "{0} is arriving today.",
+      "Keine Buchungen geplant — jetzt starten!": "No bookings scheduled — get started now!",
+      "Keine offenen Anfragen — alles bestätigt!": "No open requests — everything confirmed!",
+      "Neu": "New",
+      "Neue Anfragen": "New Requests",
+      "Neue Buchung": "New Booking",
+      "Neue Buchungsanfragen": "New Booking Requests",
+      "Nächste Anreise: {0} am {1}": "Next Arrival: {0} on {1}",
+      "Zeitraum angepasst": "Period Adjusted",
+      "wartet auf Check-out — bitte jetzt abmelden.": "awaiting check-out — please sign out now.",
+      "{0} reist an — {1} reist ab.": "{0} arriving — {1} departing.",
+      "✓ Bestätigen": "✓ Confirm",
+      "✓ Check-in": "✓ Check-In",
+      "✓ Check-out": "✓ Check-Out"
+    }
+  },
+  "v": 1
+}

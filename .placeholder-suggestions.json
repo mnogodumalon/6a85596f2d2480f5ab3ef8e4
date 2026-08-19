@@ -1,0 +1,77 @@
+{
+  "KundenDialog.tsx": {
+    "vorname": "z. B. Max",
+    "nachname": "z. B. Müller",
+    "email": "z. B. max.mueller@example.com",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "plz": "z. B. 12345",
+    "ort": "z. B. Berlin",
+    "telefon": "z. B. 030 123456789",
+    "notizen": "Besonderheiten, Kontaktzeiten, Zahlungsweise..."
+  },
+  "HundeDialog.tsx": {
+    "name": "z. B. Bella",
+    "rasse": "z. B. Labrador Retriever",
+    "geburtsdatum": "Wann wurde der Hund geboren?",
+    "geschlecht": "Geschlecht auswählen",
+    "gewicht_kg": "z. B. 25",
+    "impfstatus": "Impfschutz vollständig?",
+    "gesundheitshinweise": "Allergien, Erkrankungen, Besonderheiten...",
+    "futterhinweise": "Fütterungszeiten, Diät, Allergien...",
+    "besitzer": "Besitzer wählen"
+  },
+  "PlaetzeDialog.tsx": {
+    "bezeichnung": "z. B. Platz 1-A",
+    "typ": "Platztyp auswählen",
+    "beschreibung": "Ausstattung, Größe, Besonderheiten...",
+    "verfuegbar": "Verfügbar?"
+  },
+  "BuchungenDialog.tsx": {
+    "kunde": "Welcher Kunde?",
+    "hund": "Welcher Hund?",
+    "platz": "Welcher Platz?",
+    "anreisedatum": "Wann kommt der Hund an?",
+    "abreisedatum": "Wann reist der Hund ab?",
+    "status": "Buchungsstatus wählen",
+    "preis": "z. B. 120,00",
+    "besondere_hinweise": "Besonderheiten, Verhalten, spezielle Wünsche...",
+    "interne_notizen": "Notizen für das Team..."
+  },
+  "BuchungsanfragenDialog.tsx": {
+    "interessent_vorname": "z. B. Anna",
+    "interessent_nachname": "z. B. Schmidt",
+    "interessent_telefon": "z. B. 040 987654321",
+    "interessent_email": "z. B. anna@example.com",
+    "hund_name": "z. B. Max",
+    "hund_rasse": "z. B. Deutscher Schäferhund",
+    "wunsch_anreise": "Wann soll der Hund ankommen?",
+    "wunsch_abreise": "Wann soll der Hund abreisen?",
+    "anfrage_status": "Anfrage-Status auswählen",
+    "nachricht": "Nachricht, Fragen, spezielle Wünsche...",
+    "interne_notizen_anfrage": "Interne Notizen für das Team..."
+  },
+  "PfotenPortraetsDialog.tsx": {
+    "buchung": "Zu welcher Buchung?",
+    "hund": "Welcher Hund?",
+    "titel": "z. B. Sonnenbad im Park",
+    "versandstatus": "Versandstatus auswählen",
+    "widmung": "Persönliche Widmung, Danksagung...",
+    "erstellungsdatum": "Wann wurde das Portrait erstellt?"
+  },
+  "WebsiteDialog.tsx": {
+    "website_ort": "z. B. Berlin-Charlottenburg",
+    "unternehmensname": "z. B. PfotenPension Berlin",
+    "slogan": "z. B. Zweites Zuhause für Ihren Hund",
+    "ueber_uns": "Wer seid ihr, Leidenschaft, Geschichte...",
+    "leistungen": "Eine Leistung pro Zeile",
+    "anzahl_plaetze": "z. B. 12",
+    "preise": "Preise pro Übernachtung, Rabatte...",
+    "oeffnungszeiten": "Öffnungszeiten pro Tag / Wochentag",
+    "website_telefon": "z. B. 030 111222333",
+    "website_email": "z. B. info@pfotenpension.de",
+    "website_strasse": "z. B. Parkstraße",
+    "website_hausnummer": "z. B. 99",
+    "website_plz": "z. B. 14050"
+  }
+}
